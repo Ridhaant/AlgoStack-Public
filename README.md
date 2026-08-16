@@ -17,22 +17,15 @@
   <img src="https://img.shields.io/badge/Data_Bus-ZeroMQ_IPC-black?style=for-the-badge&logo=zeromq&logoColor=DF0000" />
 </p>
 
-### Sole-Authored & Architected by **[Ridhaant Thackur](https://ridhaant.github.io/portfolio/)**
-*Computer Science & Engineering | High-Performance Computing | FinTech*
-
 </div>
 
 ---
 
 ## ⚡ Engineering Prowess & System Architecture
 
-**AlgoStack** is not a standard application—it is a **37,228-line distributed trading infrastructure** built from scratch to operate concurrently across the Indian Equities (NSE), Commodities (MCX), and Crypto (Binance) markets. 
+**AlgoStack** is an institutional-grade distributed algorithmic trading infrastructure built natively in Python to operate concurrently across the Indian Equities (NSE), Commodities (MCX), and Crypto (Binance) markets. 
 
-Built with zero reliance on heavy frameworks, the engine demonstrates extreme programming principles, low-level memory management, and high-performance computing (HPC) techniques natively engineered in Python and C++.
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Ridhaant&repo=AlgoStack-Public&theme=tokyonight&show_icons=true" />
-</div>
+Built with zero reliance on heavy frameworks, the engine demonstrates extreme programming principles, low-level memory management, and high-performance computing (HPC) techniques.
 
 <br>
 
@@ -60,19 +53,6 @@ Built with zero reliance on heavy frameworks, the engine demonstrates extreme pr
 
 ---
 
-## 📊 Developer Metrics & Analytics
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Ridhaant&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ridhaant&theme=tokyonight&hide_border=true" width="48%" />
-</div>
-<br>
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ridhaant&theme=tokyonight&hide_border=true&layout=compact" />
-</div>
-
----
-
 ## 🛡️ White-Label & Licensing
 
 **Copyright (c) 2026 Ridhaant Thackur - AlgoStack Enterprise**
@@ -81,6 +61,6 @@ Built with zero reliance on heavy frameworks, the engine demonstrates extreme pr
 <div align="center">
   <br>
   <a href="https://ridhaant.github.io/portfolio/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=2000&color=10B981&center=true&vCenter=true&width=400&lines=View+Interactive+Portfolio+->;Contact+for+Enterprise+Access" alt="Portfolio Link" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=2000&color=10B981&center=true&vCenter=true&width=400&lines=Sole-Authored+By+Ridhaant+Thackur;Contact+for+Enterprise+Access" alt="Portfolio Link" />
   </a>
 </div>

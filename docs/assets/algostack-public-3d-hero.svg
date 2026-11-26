@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="100%" role="img" aria-label="AlgoStack-Public 3D isometric architectural showcase hero">
+  <defs>
+    <radialGradient id="apBg" cx="68%" cy="46%" r="68%">
+      <stop offset="0%" stop-color="#132c3d" /><stop offset="55%" stop-color="#091624" /><stop offset="100%" stop-color="#040911" />
+    </radialGradient>
+    <clipPath id="apClip"><rect width="1200" height="440" rx="18" /></clipPath>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+      @keyframes flt { 0%,100%{transform:translateY(0);} 50%{transform:translateY(-8px);} }
+      .l1 { animation: flt 5s ease-in-out infinite; }
+      .l2 { animation: flt 5s ease-in-out infinite 0.5s; }
+    </style>
+  </defs>
+  <g clip-path="url(#apClip)">
+    <rect width="1200" height="440" fill="url(#apBg)" />
+    <g transform="translate(54, 52)">
+      <rect x="0" y="0" width="356" height="28" rx="14" fill="#0f2537" stroke="#38bdf8" stroke-opacity="0.5" />
+      <circle cx="16" cy="14" r="4.5" fill="#38bdf8"><animate attributeName="opacity" values="1;0.3;1" dur="1.6s" repeatCount="indefinite" /></circle>
+      <text x="30" y="18.5" fill="#bae6fd" font-size="11.5" font-weight="700" letter-spacing="1.4" class="mono">ALGOSTACK ARCHITECTURE &amp; ECOSYSTEM HUB</text>
+
+      <text x="0" y="84" fill="#ffffff" font-size="40" font-weight="800" letter-spacing="-1" class="sans">AlgoStack Public</text>
+      <text x="0" y="120" fill="#7dd3fc" font-size="18" font-weight="600" class="sans">Open Systems Design Showcase &amp; Extracted Sub-Library Portal</text>
+      <text x="0" y="150" fill="#cbd5e1" font-size="13.5" class="sans">
+        <tspan x="0" dy="0">Public architectural overview linking the full AlgoStack implementation</tspan>
+        <tspan x="0" dy="20">with its four standalone extracted libraries: VectorSweep, Nexus-Price-Bus,</tspan>
+        <tspan x="0" dy="20">SentiTrade, and SentinelVault.</tspan>
+      </text>
+
+      <g transform="translate(0, 232)" class="mono" font-size="11.5" font-weight="600">
+        <rect x="0" y="0" width="126" height="28" rx="6" fill="#172c12" stroke="#84cc16" stroke-opacity="0.4" /><text x="12" y="18" fill="#bef264">VectorSweep</text>
+        <rect x="136" y="0" width="150" height="28" rx="6" fill="#0e293f" stroke="#38bdf8" stroke-opacity="0.4" /><text x="148" y="18" fill="#7dd3fc">Nexus-Price-Bus</text>
+        <rect x="296" y="0" width="114" height="28" rx="6" fill="#0f291c" stroke="#22c55e" stroke-opacity="0.4" /><text x="308" y="18" fill="#86efac">SentiTrade</text>
+        <rect x="0" y="38" width="136" height="28" rx="6" fill="#162244" stroke="#60a5fa" stroke-opacity="0.4" /><text x="12" y="56" fill="#93c5fd">SentinelVault</text>
+        <rect x="146" y="38" width="166" height="28" rx="6" fill="#211608" stroke="#f59e0b" stroke-opacity="0.4" /><text x="158" y="56" fill="#fde68a">AlgoStack Core</text>
+      </g>
+    </g>
+
+    <g transform="translate(860, 290)"><g class="l2">
+      <polygon points="-150,0 0,72 0,90 -150,18" fill="#1d4ed8" /><polygon points="0,72 150,0 150,18 0,90" fill="#1e3a8a" />
+      <polygon points="0,-72 150,0 0,72 -150,0" fill="#2563eb" stroke="#bfdbfe" stroke-width="1.5" />
+      <g transform="matrix(0.866,0.433,-0.866,0.433,-3,2)"><text x="-74" y="4" fill="#fff" font-size="13" font-weight="800" class="mono">4 EXTRACTED PKGS</text></g>
+    </g></g>
+    <g transform="translate(860, 175)"><g class="l1">
+      <polygon points="-130,0 0,62 0,80 -130,18" fill="#0f766e" /><polygon points="0,62 130,0 130,18 0,80" fill="#115e59" />
+      <polygon points="0,-62 130,0 0,62 -130,0" fill="#14b8a6" stroke="#ccfbf1" stroke-width="1.7" />
+      <g transform="matrix(0.866,0.433,-0.866,0.433,-3,2)"><text x="-72" y="4" fill="#fff" font-size="13.5" font-weight="800" class="mono">SYSTEM BLUEPRINT</text></g>
+    </g></g>
+
+    <rect x="0" y="406" width="1200" height="34" fill="#03070e" fill-opacity="0.92" />
+    <text x="54" y="427" fill="#7dd3fc" font-size="11" class="mono">github.com/Ridhaant/AlgoStack-Public  ·  Architecture &amp; Extracted Library Index</text>
+  </g>
+</svg>

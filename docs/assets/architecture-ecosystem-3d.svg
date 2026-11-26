@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="100%" role="img" aria-label="AlgoStack extracted open-source modular ecosystem 3D diagram">
+  <defs>
+    <linearGradient id="apArchBg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#050b12" /><stop offset="100%" stop-color="#0a1f30" /></linearGradient>
+    <clipPath id="apAClip"><rect width="1200" height="420" rx="18" /></clipPath>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+      @keyframes b { 0%,100%{transform:translateY(0);} 50%{transform:translateY(-6px);} }
+      .ba { animation: b 4.2s ease-in-out infinite; }
+      .bb { animation: b 4.2s ease-in-out infinite 0.55s; }
+    </style>
+  </defs>
+  <g clip-path="url(#apAClip)">
+    <rect width="1200" height="420" fill="url(#apArchBg)" />
+    <text x="48" y="44" fill="#38bdf8" font-size="11.5" font-weight="700" letter-spacing="1.6" class="mono">MODULAR EXTRACTION MAP · CORE MONOLITH → 4 INDEPENDENT LIBRARIES</text>
+    <text x="48" y="72" fill="#ffffff" font-size="24" font-weight="800" class="sans">How AlgoStack Subsystems Decompose Into Focused Open-Source Packages</text>
+
+    <path d="M185 180 L450 180 L740 180 L1015 180" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-dasharray="7 7" stroke-opacity="0.7" />
+
+    <g transform="translate(185, 175)"><g class="ba">
+      <polygon points="-88,0 0,44 0,60 -88,16" fill="#4d7c0f" /><polygon points="0,44 88,0 88,16 0,60" fill="#365314" />
+      <polygon points="0,-44 88,0 0,44 -88,0" fill="#84cc16" stroke="#ecfccb" />
+      <g transform="matrix(0.866,0.433,-0.866,0.433,-2,2)"><text x="-48" y="4" fill="#081404" font-size="11.5" font-weight="800" class="mono">VECTORSWEEP</text></g>
+    </g></g>
+    <g transform="translate(56, 260)"><rect width="256" height="110" rx="10" fill="#101d0e" stroke="#84cc16" stroke-opacity="0.45" />
+      <text x="14" y="24" fill="#a3e635" font-size="11.5" font-weight="700" class="mono">COMPUTE KERNEL</text>
+      <text x="14" y="48" fill="#e2e8f0" font-size="12" class="sans">• CuPy CUDA → Numba → NumPy</text>
+      <text x="14" y="68" fill="#e2e8f0" font-size="12" class="sans">• 31.34M evals/s measured JIT</text>
+      <text x="14" y="88" fill="#bef264" font-size="12" class="sans">• 11/11 pytest tests passing</text>
+    </g>
+
+    <g transform="translate(450, 175)"><g class="bb">
+      <polygon points="-88,0 0,44 0,60 -88,16" fill="#0369a1" /><polygon points="0,44 88,0 88,16 0,60" fill="#075985" />
+      <polygon points="0,-44 88,0 0,44 -88,0" fill="#0ea5e9" stroke="#e0f2fe" />
+      <g transform="matrix(0.866,0.433,-0.866,0.433,-2,2)"><text x="-46" y="4" fill="#fff" font-size="11.5" font-weight="800" class="mono">NEXUS BUS</text></g>
+    </g></g>
+    <g transform="translate(328, 260)"><rect width="248" height="110" rx="10" fill="#091a2c" stroke="#38bdf8" stroke-opacity="0.45" />
+      <text x="14" y="24" fill="#38bdf8" font-size="11.5" font-weight="700" class="mono">ZMQ + ATOMIC IPC</text>
+      <text x="14" y="48" fill="#e2e8f0" font-size="12" class="sans">• 109K+ msg/s ZMQ PUB/SUB</text>
+      <text x="14" y="68" fill="#e2e8f0" font-size="12" class="sans">• os.replace() JSON fallback</text>
+      <text x="14" y="88" fill="#7dd3fc" font-size="12" class="sans">• 5/5 pytest tests passing</text>
+    </g>
+
+    <g transform="translate(740, 175)"><g class="ba">
+      <polygon points="-88,0 0,44 0,60 -88,16" fill="#15803d" /><polygon points="0,44 88,0 88,16 0,60" fill="#166534" />
+      <polygon points="0,-44 88,0 0,44 -88,0" fill="#22c55e" stroke="#dcfce7" />
+      <g transform="matrix(0.866,0.433,-0.866,0.433,-2,2)"><text x="-44" y="4" fill="#052e16" font-size="11.5" font-weight="800" class="mono">SENTITRADE</text></g>
+    </g></g>
+    <g transform="translate(600, 260)"><rect width="268" height="110" rx="10" fill="#0a2015" stroke="#4ade80" stroke-opacity="0.45" />
+      <text x="14" y="24" fill="#4ade80" font-size="11.5" font-weight="700" class="mono">FINANCIAL NLP</text>
+      <text x="14" y="48" fill="#e2e8f0" font-size="12" class="sans">• VADER + 11-sector classifier</text>
+      <text x="14" y="68" fill="#e2e8f0" font-size="12" class="sans">• SHA-256 10K FIFO deduplication</text>
+      <text x="14" y="88" fill="#bbf7d0" font-size="12" class="sans">• 17/17 pytest tests passing</text>
+    </g>
+
+    <g transform="translate(1015, 175)"><g class="bb">
+      <polygon points="-88,0 0,44 0,60 -88,16" fill="#1d4ed8" /><polygon points="0,44 88,0 88,16 0,60" fill="#1e3a8a" />
+      <polygon points="0,-44 88,0 0,44 -88,0" fill="#3b82f6" stroke="#dbeafe" />
+      <g transform="matrix(0.866,0.433,-0.866,0.433,-2,2)"><text x="-50" y="4" fill="#fff" font-size="11.5" font-weight="800" class="mono">SENTINELVAULT</text></g>
+    </g></g>
+    <g transform="translate(888, 260)"><rect width="256" height="110" rx="10" fill="#0d182b" stroke="#60a5fa" stroke-opacity="0.45" />
+      <text x="14" y="24" fill="#60a5fa" font-size="11.5" font-weight="700" class="mono">ZERO-TRUST AUTH</text>
+      <text x="14" y="48" fill="#e2e8f0" font-size="12" class="sans">• AES-256-GCM + TOTP RFC 6238</text>
+      <text x="14" y="68" fill="#e2e8f0" font-size="12" class="sans">• Shamir threshold + Audit chain</text>
+      <text x="14" y="88" fill="#93c5fd" font-size="12" class="sans">• 8-view security workbench</text>
+    </g>
+
+    <circle r="5" fill="#38bdf8"><animateMotion dur="2.6s" repeatCount="indefinite" path="M185 180 L450 180 L740 180 L1015 180" /></circle>
+  </g>
+</svg>

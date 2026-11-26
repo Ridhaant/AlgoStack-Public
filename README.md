@@ -1,66 +1,46 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=120&section=header&text=AlgoStack%20Core%20Engine&fontSize=50&fontAlignY=40&desc=Institutional-Grade%20Trading%20Infrastructure&descAlignY=65" alt="AlgoStack Banner" width="100%" />
-
-<br><br>
-
-<a href="https://github.com/Ridhaant">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2563EB&center=true&vCenter=true&width=800&lines=>_INITIATING_ALGOSTACK_ENGINE...;>_LOADING_37%2C228_LOC...;>_SPAWNING_24_CONCURRENT_PROCESSES...;>_SYSTEMS_ONLINE" alt="Typing SVG" />
-</a>
-
-<br>
-
 <p align="center">
-  <img src="https://img.shields.io/badge/Architecture-Distributed_Systems-black?style=for-the-badge&logo=apachekafka&logoColor=white" />
-  <img src="https://img.shields.io/badge/Concurrency-Multiprocessing-black?style=for-the-badge&logo=gnubash&logoColor=4EAA25" />
-  <img src="https://img.shields.io/badge/HPC-CUDA_%7C_JIT-black?style=for-the-badge&logo=nvidia&logoColor=76B900" />
-  <img src="https://img.shields.io/badge/Data_Bus-ZeroMQ_IPC-black?style=for-the-badge&logo=zeromq&logoColor=DF0000" />
+  <img src="docs/assets/algostack-public-3d-hero.svg" alt="AlgoStack-Public 3D Isometric Systems Blueprint Hero" width="100%" />
 </p>
 
-</div>
+<h1 align="center">AlgoStack Public — Architectural Overview &amp; Subsystem Index</h1>
 
----
+<p align="center">
+  <strong>Public systems blueprint &amp; white-label engineering summary for AlgoStack's multi-market execution, IPC, GPU sweeping, and cryptographic perimeter architecture.</strong>
+</p>
 
-## ⚡ Engineering Prowess & System Architecture
-
-**AlgoStack** is an institutional-grade distributed algorithmic trading infrastructure built natively in Python to operate concurrently across the Indian Equities (NSE), Commodities (MCX), and Crypto (Binance) markets. 
-
-Built with zero reliance on heavy frameworks, the engine demonstrates extreme programming principles, low-level memory management, and high-performance computing (HPC) techniques.
-
-<br>
-
-### 🧠 1. Auto-Healing Process Topology
-> **Problem:** Live trading systems cannot crash. Standard try/catch blocks are insufficient for kernel-level socket drops or memory faults.
-> 
-> **Solution:** Engineered a custom **Process Supervisor (`autohealer.py`)** that manages 24 distinct OS processes. It maps dependencies natively, monitors heartbeat signals via IPC, and executes targeted, dependency-ordered restarts in micro-seconds without dropping active positions.
-
-### 🚄 2. Atomic ZeroMQ IPC Data Bus
-> **Problem:** Database I/O is too slow for high-frequency tick data distribution across 24 processes.
-> 
-> **Solution:** Architected a **High-Water Mark (HWM) PUB/SUB messaging bus** using ZeroMQ. The bus handles thousands of atomic JSON writes per second, utilizing backpressure mechanisms to ensure flawless, non-blocking inter-process communication natively in memory.
-
-### 🖥️ 3. GPU-Accelerated Parameter Sweeping
-> **Problem:** Evaluating millions of algorithmic variants across full intraday price series is bottlenecked by the Python GIL.
-> 
-> **Solution:** Built `VectorSweep`, an auto-detecting compute fallback library. It attempts vectorized matrix evaluation on the GPU via **CuPy (CUDA 12)**. If GPU hardware is missing, it drops to **Numba JIT compilation**, and finally to **NumPy Broadcasting**. Result: **1.2M+ evaluations per tick** without Python `float64` step drift.
-
-### 🌐 4. Custom RFC-6238 Authentication Stack
-> **Problem:** Third-party auth providers introduce external latency and privacy risks.
-> 
-> **Solution:** Built `SentinelVault`, a self-hosted, 1,481 LOC authentication service fully compliant with **RFC-6238 for TOTP Two-Factor Authentication**, backed by Role-Based Access Control (RBAC), CSRF hardening, and tamper-evident audit logs.
-
-<br>
-
----
-
-## 🛡️ White-Label & Licensing
-
-**Copyright (c) 2026 Ridhaant Thackur - AlgoStack Enterprise**
-*All rights reserved. Unauthorized commercial use, direct duplication of proprietary trading algorithms, or resale is strictly prohibited.*
-
-<div align="center">
-  <br>
-  <a href="https://ridhaant.github.io/portfolio/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=2000&color=10B981&center=true&vCenter=true&width=400&lines=Sole-Authored+By+Ridhaant+Thackur;Contact+for+Enterprise+Access" alt="Portfolio Link" />
+<p align="center">
+  <a href="https://github.com/Ridhaant/AlgoStack">
+    <img src="https://img.shields.io/badge/Core%20Implementation-AlgoStack%20(62.9K%20LOC)-0284c7?style=for-the-badge&logo=github&logoColor=white" alt="AlgoStack Core Implementation" />
   </a>
-</div>
+  <img src="https://img.shields.io/badge/Architecture-Distributed%20Systems-0f766e?style=for-the-badge" alt="Distributed Systems" />
+  <img src="https://img.shields.io/badge/HPC-CuPy%20CUDA%20%7C%20Numba%20JIT-65a30d?style=for-the-badge&logo=nvidia&logoColor=white" alt="CUDA and Numba JIT" />
+  <img src="https://img.shields.io/badge/IPC-ZeroMQ%20PUB%2FSUB-dc2626?style=for-the-badge&logo=zeromq&logoColor=white" alt="ZeroMQ IPC" />
+</p>
+
+---
+
+## Companion Extracted Libraries
+
+Four independent subsystems extracted out of the parent [AlgoStack](https://github.com/Ridhaant/AlgoStack) platform are maintained and tested in dedicated open repositories:
+
+<p align="center">
+  <img src="docs/assets/architecture-ecosystem-3d.svg" alt="AlgoStack Extracted Open-Source Libraries 3D Architecture" width="100%" />
+</p>
+
+| Component | Focus | Repository |
+| :--- | :--- | :--- |
+| **Compute Engine** | 3-tier CUDA / Numba JIT / NumPy parameter sweeping & `Decimal` step grids | [**Ridhaant/VectorSweep**](https://github.com/Ridhaant/VectorSweep) |
+| **Market Data Bus** | Topic-routed ZeroMQ PUB/SUB + atomic `os.replace()` JSON fallback | [**Ridhaant/Nexus-Price-Bus**](https://github.com/Ridhaant/Nexus-Price-Bus) |
+| **Financial NLP** | Indian RSS ingestion, 11-sector tagging, SHA-256 FIFO dedup & Dash UI | [**Ridhaant/SentiTrade**](https://github.com/Ridhaant/SentiTrade) |
+| **Security & Auth** | AES-256-GCM AEAD, RFC 6238 TOTP, RBAC, Shamir shares & hash-chained audit | [**Ridhaant/SentinelVault**](https://github.com/Ridhaant/SentinelVault) |
+
+---
+
+## Core Architectural Pillars
+
+1. **Auto-Healing Process Supervision (`autohealer.py`):** Maps supervised trading, scanning, and monitoring workers with restart rate guards, market-calendar session boundaries, CPU affinity pinning, and captive-portal keepalive monitoring.
+2. **ZeroMQ HWM IPC + Crash-Safe Snapshots (`ipc_bus.py`):** Isolates high-frequency quote fan-out from blocking disk I/O via `SNDHWM`/`LINGER=0` sockets backed by write-then-`os.replace()` JSON atomicity.
+3. **Zero-Drift Vectorised Sweeping (`sweep_core.py`, `gpu_sweep.py`):** Evaluates full intraday target/stop-loss state matrices via GPU VRAM or `@njit(parallel=True)` LLVM loops using 28-digit `Decimal` grids.
+4. **Zero-Trust Enterprise Security (`enterprise_auth.py`):** Self-hosted Argon2id/TOTP authentication with tamper-evident SHA-256 JSONL audit chaining.
+
+> **Repository Note:** Full Python source modules (`62,987` LOC across root & package) and live Plotly Dash terminal captures live directly in [**Ridhaant/AlgoStack**](https://github.com/Ridhaant/AlgoStack); this repository serves as the public white-label architectural showcase and index.

@@ -36,11 +36,18 @@ Four independent subsystems extracted out of the parent [AlgoStack](https://gith
 
 ---
 
-## Core Architectural Pillars
+## Core Architectural Pillars &amp; Skills Demonstrated
 
 1. **Auto-Healing Process Supervision (`autohealer.py`):** Maps supervised trading, scanning, and monitoring workers with restart rate guards, market-calendar session boundaries, CPU affinity pinning, and captive-portal keepalive monitoring.
 2. **ZeroMQ HWM IPC + Crash-Safe Snapshots (`ipc_bus.py`):** Isolates high-frequency quote fan-out from blocking disk I/O via `SNDHWM`/`LINGER=0` sockets backed by write-then-`os.replace()` JSON atomicity.
 3. **Zero-Drift Vectorised Sweeping (`sweep_core.py`, `gpu_sweep.py`):** Evaluates full intraday target/stop-loss state matrices via GPU VRAM or `@njit(parallel=True)` LLVM loops using 28-digit `Decimal` grids.
 4. **Zero-Trust Enterprise Security (`enterprise_auth.py`):** Self-hosted Argon2id/TOTP authentication with tamper-evident SHA-256 JSONL audit chaining.
 
-> **Repository Note:** Full Python source modules (`62,987` LOC across root & package) and live Plotly Dash terminal captures live directly in [**Ridhaant/AlgoStack**](https://github.com/Ridhaant/AlgoStack); this repository serves as the public white-label architectural showcase and index.
+| Recruiter Focus | Skills Demonstrated Across Linked Implementations | Where Verified Code Lives |
+| :--- | :--- | :--- |
+| **HPC &amp; Quant Engineering** | CUDA / CuPy, Numba `@njit`, SoA NumPy vectorisation, `Decimal(prec=28)` grids | [**Ridhaant/VectorSweep**](https://github.com/Ridhaant/VectorSweep) (`11/11` pytest) |
+| **Distributed Systems &amp; IPC** | ZeroMQ `PUB/SUB`, `SNDHWM`/`LINGER=0`, POSIX/NT atomic `os.replace()` snapshots | [**Ridhaant/Nexus-Price-Bus**](https://github.com/Ridhaant/Nexus-Price-Bus) (`5/5` pytest) |
+| **Applied NLP &amp; Streaming** | VADER + NSE/BSE lexicon scoring, SHA-256 `10K` FIFO dedup, Plotly Dash | [**Ridhaant/SentiTrade**](https://github.com/Ridhaant/SentiTrade) (`17/17` pytest) |
+| **Security &amp; Production Suite** | AES-256-GCM AEAD, Argon2id, RFC 6238 TOTP, Hash Audit Logs, Multi-Market Watchdog | [**Ridhaant/SentinelVault**](https://github.com/Ridhaant/SentinelVault) &amp; [**Ridhaant/AlgoStack**](https://github.com/Ridhaant/AlgoStack) |
+
+> **Honest Repository Scope:** This `AlgoStack-Public` repository holds the public directory layout (`0`-byte architectural placeholders) and visual documentation index; full executable Python modules (`62,987` LOC across `75` files) and live terminal screenshots are hosted in [**Ridhaant/AlgoStack**](https://github.com/Ridhaant/AlgoStack) and the 4 tested companion repositories linked above.
